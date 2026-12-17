@@ -1,0 +1,6 @@
+cmake-build-*/
+.idea/
+*.exe
+input.txt
+clion-plugin/build/
+clion-plugin/dist/

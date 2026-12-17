@@ -1,0 +1,27 @@
+<idea-plugin>
+  <id>local.algo.archive</id>
+  <name>Algo One-Click Archive</name>
+  <version>1.0.0</version>
+  <vendor>Local</vendor>
+  <description><![CDATA[
+    One-click toolbar button for algorithm practice: saves main.cpp into archive/YYYY-MM-DD_NN.cpp and resets main.cpp from templates/main.cpp.
+  ]]></description>
+  <idea-version since-build="241"/>
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <notificationGroup id="AlgoArchive" displayType="BALLOON"/>
+  </extensions>
+
+  <actions>
+    <action id="AlgoArchive.ArchiveMainAction"
+            class="local.algoarchive.ArchiveMainAction"
+            text="一键归档 (Archive)"
+            description="按日期归档 main.cpp 到 archive/ 并重置模板"
+            icon="AllIcons.FileTypes.Archive">
+      <add-to-group group-id="MainToolbarRight" anchor="first"/>
+      <add-to-group group-id="MainToolBar" anchor="last"/>
+      <add-to-group group-id="ToolsMenu" anchor="last"/>
+    </action>
+  </actions>
+</idea-plugin>
